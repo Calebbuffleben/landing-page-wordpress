@@ -1,0 +1,21 @@
+INSTRUÇÕES PARA SCREENSHOT DO TEMA
+
+Para completar o tema WordPress, você precisa criar um arquivo screenshot.png com as seguintes especificações:
+
+1. Nome do arquivo: screenshot.png
+2. Dimensões: 1200x900 pixels
+3. Formato: PNG
+4. Localização: pasta raiz do tema (wordpress/wp-content/themes/docura-theme/)
+
+O screenshot deve mostrar:
+- A página inicial do tema
+- O hero section com o título "Renata Becker Confeitaria Artesanal"
+- As cores principais do tema (rosa #A80777 e laranja #DB8200)
+- O design responsivo e moderno
+
+Você pode:
+1. Tirar um screenshot da página quando o tema estiver ativo no WordPress
+2. Criar uma imagem representativa do design do tema
+3. Usar uma ferramenta de design para criar o screenshot
+
+O screenshot será exibido no painel administrativo do WordPress quando o tema estiver instalado. 
